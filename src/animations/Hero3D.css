@@ -1,0 +1,4 @@
+.hero3d { position: absolute; inset: 0; }
+.hero3d canvas { display: block; touch-action: pan-y; cursor: grab; outline: none; }
+.hero3d canvas:active { cursor: grabbing; }
+.hero3d canvas:focus-visible { outline: 2px solid var(--champagne); outline-offset: -4px; }

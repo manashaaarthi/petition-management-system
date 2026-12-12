@@ -1,0 +1,7 @@
+const en = { dashboard: 'Dashboard', submit: 'New Petition', mine: 'My Petitions', notifications: 'Notifications', welcome: 'Welcome', total: 'Total petitions', open: 'In progress', info: 'Need information', closed: 'Closed',
+  department: 'Department', subject: 'Complaint subject', description: 'Description', location: 'Complaint location', attachments: 'Photos and PDF documents', useLoc: 'Use my current location', send: 'Submit petition',
+  none: 'You have no petitions yet. Submit your first petition to get started.', recent: 'Recent petitions', respond: 'Provide the requested information', sendResp: 'Send response', noNotif: 'No notifications yet.', select: 'Select a department' }
+const ta = { dashboard: 'முகப்பு', submit: 'புதிய மனு', mine: 'என் மனுக்கள்', notifications: 'அறிவிப்புகள்', welcome: 'வணக்கம்', total: 'மொத்த மனுக்கள்', open: 'நடவடிக்கையில்', info: 'கூடுதல் தகவல் தேவை', closed: 'முடிக்கப்பட்டவை',
+  department: 'துறை', subject: 'புகார் தலைப்பு', description: 'விவரம்', location: 'புகார் இடம்', attachments: 'புகைப்படங்கள் மற்றும் PDF ஆவணங்கள்', useLoc: 'என் தற்போதைய இடத்தைப் பயன்படுத்து', send: 'மனுவைச் சமர்ப்பிக்கவும்',
+  none: 'இன்னும் மனுக்கள் இல்லை. உங்கள் முதல் மனுவைச் சமர்ப்பிக்கவும்.', recent: 'சமீபத்திய மனுக்கள்', respond: 'கோரப்பட்ட தகவலை வழங்கவும்', sendResp: 'பதிலை அனுப்பு', noNotif: 'அறிவிப்புகள் எதுவும் இல்லை.', select: 'துறையைத் தேர்ந்தெடுக்கவும்' }
+export const DICT = { en, ta }
